@@ -3,6 +3,7 @@
 // ***
 // ****
 // *****
+
 import java.util.Scanner;
 public class p2 {
     public static void pat2(int n){
