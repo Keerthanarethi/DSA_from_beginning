@@ -1,3 +1,8 @@
+// *****
+// *****
+// *****
+// *****
+// *****
 import java.util.Scanner;
 class p1{
     public static void pat1(int n){
