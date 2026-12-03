@@ -1,3 +1,6 @@
+// Input: n=5, arr = [1,2,3,4,5]
+// Output: 15
+
 package Arrays;
 import java.util.*;
 public class SumOfArrayElements {
@@ -18,3 +21,6 @@ public class SumOfArrayElements {
         System.out.println(summ(arr, n));
     }
 }
+
+// Time Complexity = O(n)
+// Space Complexity = O(1)
