@@ -23,3 +23,6 @@ public class SumOfArrayElements_brute{
         sc.close();
     }
 }
+
+Time Complexity = O(n^2)
+Space Complexity = O(1)
