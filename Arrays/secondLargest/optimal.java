@@ -17,6 +17,29 @@ public class optimal {
             }
         }
         return found ? second : -1;
+
+
+
+        /*if (nums.length < 2) return -1;
+
+        int largest = nums[0];
+        int secondLargest = Integer.MIN_VALUE;
+
+        for (int i = 1; i < nums.length; i++) {
+            if (nums[i] > largest) {
+                secondLargest = largest;
+                largest = nums[i];
+            }
+            else if (nums[i] < largest && nums[i] > secondLargest) {
+                secondLargest = nums[i];
+            }
+        }
+
+        if (secondLargest == Integer.MIN_VALUE) {
+            return -1;
+        }
+
+        return secondLargest; */
     }
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
