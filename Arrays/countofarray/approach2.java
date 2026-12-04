@@ -12,14 +12,20 @@ public class approach2 {
         }
         return cnt;*/
 
-        int count = 0;
-
+        /*int count = 0;
         for(int i = 0; i < n; i++) {
             if(arr[i] % 2 != 0) {
                 count++;
             }
         }
+        return count;*/
 
+        int count = 0;
+        for(int num : arr) {
+            if(num % 2 != 0) {
+                count++;
+            }
+        }
         return count;
     }
     public static void main(String[] args){
