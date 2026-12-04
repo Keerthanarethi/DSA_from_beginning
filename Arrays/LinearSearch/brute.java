@@ -29,3 +29,6 @@ public class brute {
         System.out.println(lin(arr, target));
     }
 }
+
+// TC = O(N)
+// SC = O(1)
