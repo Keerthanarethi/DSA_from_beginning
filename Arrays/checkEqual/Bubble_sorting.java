@@ -54,3 +54,5 @@ public class Bubble_sorting{
         System.out.println(check(a, b, n, m));
     }
 }
+// TC = O(n^2)
+// SC = O(1)
