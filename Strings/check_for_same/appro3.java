@@ -27,3 +27,6 @@ public class appro3 {
 
     }
 }
+
+// TC = O(n)
+// SC = O(1)
