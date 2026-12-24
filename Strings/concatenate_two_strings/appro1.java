@@ -7,7 +7,7 @@ Input: s1 = "Good", s2 = "Morning"
 Output: "GoodMorning"
 Explanation: Joining "Good" and "Morning" results in "GoodMorning" */
 
-package Strings.conmcatenate_two_strings;
+package Strings.concatenate_two_strings;
 import java.util.*;
 public class appro1 {
     public static String con(String s1, String s2){

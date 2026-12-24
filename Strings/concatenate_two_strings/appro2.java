@@ -1,4 +1,4 @@
-package Strings.conmcatenate_two_strings;
+package Strings.concatenate_two_strings;
 
 import java.util.Scanner;
 
