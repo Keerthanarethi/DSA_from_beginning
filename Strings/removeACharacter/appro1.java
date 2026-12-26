@@ -24,3 +24,6 @@ public class appro1 {
         System.out.println(rem(sb, pos));
     }
 }
+
+// TC = O(n)
+// SC = O(1)
