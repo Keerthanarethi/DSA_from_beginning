@@ -28,7 +28,7 @@ Set its next to NULL to ensure that the next of the last is NULL.
 - next is a reference variable of type Node.
 - temp.next accesses the reference stored in the next field of the node pointed to by temp.
 */
-package LinkedList;
+package Singly_LinkedList;
 import java.util.*;
 class Node{
     int data; // data is a variable that stores the actual value of the node.

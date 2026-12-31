@@ -1,3 +1,4 @@
+package Singly_LinkedList;
 import java.util.Scanner;
 public class insertNodeAtFront {
     static class Node{

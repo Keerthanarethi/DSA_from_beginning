@@ -1,3 +1,4 @@
+package Singly_LinkedList;
 public class deletion_at_beginning {
     /* 
     static Node deleteHead(Node head){

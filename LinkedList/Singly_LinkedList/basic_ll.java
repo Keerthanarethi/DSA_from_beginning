@@ -1,3 +1,4 @@
+package Singly_LinkedList;
 /*Linked List: Elements are stored in non-contiguous memory locations and connected using pointers. 
 Insertion and deletion are efficient, 
 but accessing elements is slower because traversal is required.*/

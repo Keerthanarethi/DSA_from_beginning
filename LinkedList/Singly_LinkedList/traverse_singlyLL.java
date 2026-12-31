@@ -1,3 +1,4 @@
+package Singly_LinkedList;
 import java.util.*;
 
 public class traverse_singlyLL {
